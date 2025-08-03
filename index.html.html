@@ -1,0 +1,1252 @@
+<!DOCTYPE html><html lang="de"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Schwangerschaft 360°: Dein umfassender Leitfaden von der Empfängnis bis zur Geburt</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <style>
+        :root {
+            --warm-beige: #f5f1eb;
+            --soft-coral: #ffb3a1;
+            --sage-green: #9caf88;
+            --deep-navy: #2c3e50;
+            --muted-gold: #d4b896;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--warm-beige);
+            color: var(--deep-navy);
+            line-height: 1.7;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .serif-display {
+            font-family: 'Crimson Text', serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(255,179,161,0.1) 0%, rgba(156,175,136,0.1) 100%);
+        }
+        
+        .toc-fixed {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 280px;
+            height: 100vh;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            border-right: 1px solid rgba(156,175,136,0.2);
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 2rem 1.5rem;
+        }
+        
+        .main-content {
+            margin-left: 280px;
+            min-height: 100vh;
+        }
+        
+        .section-anchor {
+            scroll-margin-top: 2rem;
+        }
+        
+        .citation-link {
+            color: var(--sage-green);
+            text-decoration: none;
+            font-size: 0.85em;
+            vertical-align: super;
+            margin-left: 2px;
+        }
+        
+        .citation-link:hover {
+            text-decoration: underline;
+            color: var(--soft-coral);
+        }
+        
+        .card-elegant {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            border: 1px solid rgba(156,175,136,0.1);
+            transition: all 0.3s ease;
+            overflow-wrap: break-word;
+        }
+        
+        .card-elegant:hover {
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+            transform: translateY(-2px);
+        }
+        
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+        
+        @media (max-width: 768px) {
+            .bento-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(156,175,136,0.1) 0%, rgba(255,179,161,0.05) 100%);
+            border-left: 4px solid var(--sage-green);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid rgba(156,175,136,0.2);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--soft-coral);
+            display: block;
+        }
+        
+        .toc-link {
+            display: block;
+            padding: 0.5rem 0;
+            color: var(--deep-navy);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(156,175,136,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .toc-link:hover {
+            color: var(--soft-coral);
+            padding-left: 0.5rem;
+        }
+        
+        .toc-link.active {
+            color: var(--sage-green);
+            font-weight: 500;
+        }
+        
+        @media (max-width: 1024px) {
+            .toc-fixed {
+                transform: translateX(-100%);
+                transition: transform 0.3s ease;
+            }
+            
+            .toc-fixed.open {
+                transform: translateX(0);
+            }
+            
+            .main-content {
+                margin-left: 0;
+            }
+            
+            .bento-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+  </head>
+
+  <body>
+    <!-- Table of Contents -->
+    <nav class="toc-fixed">
+      <div class="mb-8">
+        <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Inhaltsverzeichnis</h3>
+        <a href="#hero" class="toc-link">Einführung</a>
+        <a href="#emotional-journey" class="toc-link">Emotionale Achterbahn</a>
+        <a href="#prenatal-care" class="toc-link">Vorsorge in der Schwangerschaft</a>
+        <a href="#nutrition-lifestyle" class="toc-link">Ernährung und Lebensweise</a>
+        <a href="#exercise-fitness" class="toc-link">Bewegung und Fitness</a>
+        <a href="#mental-health" class="toc-link">Psychische Gesundheit</a>
+        <a href="#childbirth" class="toc-link">Entbindung</a>
+        <a href="#postpartum" class="toc-link">Nach der Geburt</a>
+        <a href="#newborn-care" class="toc-link">Neugeborenenpflege</a>
+        <a href="#checklist" class="toc-link">Wochenbett-Checkliste</a>
+        <a href="#faqs" class="toc-link">Häufig gestellte Fragen</a>
+        <a href="#conclusion" class="toc-link">Abschluss</a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Hero Section -->
+      <section id="hero" class="section-anchor hero-gradient min-h-screen flex items-center">
+        <div class="container mx-auto px-4 md:px-8 py-16">
+          <div class="bento-grid">
+            <div class="space-y-8">
+              <div class="space-y-6">
+                <h1 class="serif-display text-4xl md:text-6xl font-bold leading-tight">
+                  <span class="text-deep-navy">Schwangerschaft</span>
+                  <br/>
+                  <span class="italic text-soft-coral">360°</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 max-w-2xl">
+                  Dein umfassender Leitfaden von der Empfängnis bis zur Geburt –
+                  fundierte Informationen, praktische Tipps und ermutigende Worte für eine selbstbestimmte Schwangerschaft.
+                </p>
+              </div>
+
+              <div class="stats-grid">
+                <div class="stat-card">
+                  <span class="stat-number">10</span>
+                  <span class="text-sm text-gray-600">Vorsorgeuntersuchungen</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-number">20%</span>
+                  <span class="text-sm text-gray-600">betroffene Mütter mit depressiven Verstimmungen</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-number">8%</span>
+                  <span class="text-sm text-gray-600">natürliche Geburten ohne medizinische Eingriffe</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-6">
+              <img src="https://kimi-web-img.moonshot.cn/img/www.dak.de/625c0de3129bbc82ccaa2dcbe882b9611ab0b016" alt="Schwangere Frau in warmem Sonnenlicht" class="w-full h-80 object-cover rounded-lg shadow-lg" size="medium" aspect="wide" color="orange" style="photo" query="schwangere Frau Sonnenlicht" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Was dich erwartet</h3>
+                <ul class="space-y-2 text-sm">
+                  <li class="flex items-center"><i class="fas fa-check text-soft-coral mr-3"></i>Umfassende Vorsorgeinformationen</li>
+                  <li class="flex items-center"><i class="fas fa-check text-soft-coral mr-3"></i>Ernährungs- und Lifestyle-Tipps</li>
+                  <li class="flex items-center"><i class="fas fa-check text-soft-coral mr-3"></i>Bewegungsempfehlungen</li>
+                  <li class="flex items-center"><i class="fas fa-check text-soft-coral mr-3"></i>Psychische Gesundheit &amp; Wohlbefinden</li>
+                  <li class="flex items-center"><i class="fas fa-check text-soft-coral mr-3"></i>Geburtsvorbereitung &amp; Wochenbett</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Emotional Journey Section -->
+      <section id="emotional-journey" class="section-anchor py-16 bg-white">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Die emotionale Achterbahn der Schwangerschaft</h2>
+
+            <div class="highlight-box">
+              <p class="text-lg mb-4">
+                Eine Schwangerschaft ist eine Zeit großer Vorfreude, aber auch eine Phase, die viele Unsicherheiten und Ängste mit sich bringen kann. Studien zeigen, dass <strong>bis zu 20 Prozent der werdenden Mütter von depressiven Verstimmungen und sogar bis zu 25 Prozent von Ängsten betroffen sind</strong>
+                <a href="https://www.klinikum.uni-heidelberg.de/newsroom/angst-und-depression-in-der-schwangerschaft-erkennen/" class="citation-link" target="_blank">[78]</a>
+                <a href="https://www.klinikum.uni-heidelberg.de/frauenklinik-zentrum/frauenheilkunde-und-geburtshilfe/forschung/schwangerschaft-geburtshilfe/psyche-schwangerschaft" class="citation-link" target="_blank">[90]</a>.
+              </p>
+              <p class="text-gray-700">
+                Diese Gefühle sind völlig normal und du bist damit nicht allein. Vielleicht machst du dir Sorgen um die Gesundheit deines Babys, fragst dich, ob du alles richtig machst, oder hast Angst vor den Schmerzen der Geburt.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Ursachen psychischer Belastung</h3>
+                <ul class="space-y-3">
+                  <li class="flex items-start">
+                    <i class="fas fa-dna text-soft-coral mt-1 mr-3"></i>
+                    <span>Hormonelle Veränderungen</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-bed text-soft-coral mt-1 mr-3"></i>
+                    <span>Körperliche Beschwerden und Schlafmangel</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-heart text-soft-coral mt-1 mr-3"></i>
+                    <span>Sorge um die Zukunft und das Baby</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-users text-soft-coral mt-1 mr-3"></i>
+                    <span>Fehlende soziale Unterstützung</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Was du tun kannst</h3>
+                <ul class="space-y-3">
+                  <li class="flex items-start">
+                    <i class="fas fa-comments text-sage-green mt-1 mr-3"></i>
+                    <span>Sprich über deine Ängste mit Vertrauenspersonen</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-user-md text-sage-green mt-1 mr-3"></i>
+                    <span>Nimm professionelle Hilfe in Anspruch</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-calendar-check text-sage-green mt-1 mr-3"></i>
+                    <span>Entscheide selbst, wann du die Schwangerschaft mitteilst</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-book text-sage-green mt-1 mr-3"></i>
+                    <span>Informiere dich umfassend</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="mt-12">
+              <img src="https://kimi-web-img.moonshot.cn/img/heilpraktikerschule.ch/231b4a334768a489a477f4948d10f416013215fc.jpg" alt="Schwangere Frau im Gespräch mit einer Therapeutin" class="w-full h-64 object-cover rounded-lg shadow-lg" size="medium" aspect="wide" style="photo" query="schwangere Frau Beratungsgespräch" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prenatal Care Section -->
+      <section id="prenatal-care" class="section-anchor py-16 bg-gray-50">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Vorsorge in der Schwangerschaft</h2>
+
+            <div class="highlight-box">
+              <p class="text-lg mb-4">
+                In Deutschland haben Schwangere einen <strong>gesetzlichen Anspruch auf insgesamt zehn Vorsorgeuntersuchungen</strong>, die entweder von einer Hebamme oder einem Arzt durchgeführt werden können <a href="https://www.familienportal.nrw/de/schwangerschaft/gesundheit/vorsorge-und-praenataldiagnostik" class="citation-link" target="_blank">[111]</a>. Die Kosten werden in beiden Fällen von den Krankenkassen übernommen.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Regelmäßige Untersuchungen</h3>
+                <div class="space-y-4">
+                  <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                    <span class="font-medium">Erstuntersuchung</span>
+                    <span class="text-sm text-gray-600">Mutterpass-Ausstellung</span>
+                  </div>
+                  <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                    <span class="font-medium">Bis 32. Woche</span>
+                    <span class="text-sm text-gray-600">Monatliche Kontrollen</span>
+                  </div>
+                  <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                    <span class="font-medium">Ab 32. Woche</span>
+                    <span class="text-sm text-gray-600">Alle 2 Wochen</span>
+                  </div>
+                  <div class="flex justify-between items-center py-2">
+                    <span class="font-medium">Standarduntersuchungen</span>
+                    <span class="text-sm text-gray-600">Blutdruck, Urin, Herztöne</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Wichtige Tests</h3>
+                <ul class="space-y-3">
+                  <li class="flex items-start">
+                    <i class="fas fa-vial text-soft-coral mt-1 mr-3"></i>
+                    <span>Bluttests: Röteln, Hepatitis B, HIV, Syphilis</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-wave-square text-soft-coral mt-1 mr-3"></i>
+                    <span>3 Ultraschalluntersuchungen (9.-12., 19.-22., 29.-32. Woche)</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-tint text-soft-coral mt-1 mr-3"></i>
+                    <span>Zuckerbelastungstest (24.-28. Woche)</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-chart-line text-soft-coral mt-1 mr-3"></i>
+                    <span>Ersttrimester-Screening (optional)</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card-elegant p-6 mt-8">
+              <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Warnsignale – Wann du sofort kontaktieren solltest</h3>
+              <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-semibold text-deep-navy mb-3">Körperliche Symptome</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li>• Starke Schmerzen im Unterbauch oder Rücken</li>
+                    <li>• Regelmäßige, schmerzhafte Wehen vor der 37. Woche</li>
+                    <li>• Starke vaginale Blutungen</li>
+                    <li>• Plötzlicher Abgang von Fruchtwasser</li>
+                    <li>• Fieber über 38°C</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-deep-navy mb-3">Babys Bewegungen &amp; Anderes</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li>• Deutlich weniger Kindsbewegungen</li>
+                    <li>• Starke Kopfschmerzen oder Sehstörungen</li>
+                    <li>• Schwindel oder sehr hoher Blutdruck</li>
+                    <li>• Anhaltende Übelkeit und Erbrechen</li>
+                    <li>• Psychische Belastungen oder starke Ängste</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Nutrition &amp; Lifestyle Section -->
+      <section id="nutrition-lifestyle" class="section-anchor py-16 bg-white">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Ernährung und Lebensweise in der Schwangerschaft</h2>
+
+            <div class="highlight-box">
+              <p class="text-lg mb-4">
+                Eine <strong>ausgewogene und nährstoffreiche Ernährung ist während der Schwangerschaft von entscheidender Bedeutung</strong>, da sie die Gesundheit von Mutter und Kind gleichermaßen unterstützt. Es geht nicht darum, &#34;für zwei&#34; zu essen, sondern <strong>für zwei zu denken</strong> und die Qualität der Nahrung in den Vordergrund zu stellen.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mt-12">
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-lg font-semibold mb-4 text-sage-green">Wichtige Nährstoffe</h3>
+                <div class="space-y-3">
+                  <div class="flex items-center">
+                    <i class="fas fa-leaf text-soft-coral mr-3"></i>
+                    <div>
+                      <span class="font-medium">Folsäure</span>
+                      <p class="text-xs text-gray-600">Senkt Risiko von Neuralrohrdefekten</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center">
+                    <i class="fas fa-magnet text-soft-coral mr-3"></i>
+                    <div>
+                      <span class="font-medium">Eisen</span>
+                      <p class="text-xs text-gray-600">Essentiell für Blutbildung</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center">
+                    <i class="fas fa-tint text-soft-coral mr-3"></i>
+                    <div>
+                      <span class="font-medium">Jod</span>
+                      <p class="text-xs text-gray-600">Für Schilddrüsenfunktion</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center">
+                    <i class="fas fa-bone text-soft-coral mr-3"></i>
+                    <div>
+                      <span class="font-medium">Calcium</span>
+                      <p class="text-xs text-gray-600">Für Knochenaufbau</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-lg font-semibold mb-4 text-sage-green">Zu meidende Lebensmittel</h3>
+                <ul class="space-y-2 text-sm">
+                  <li>• Rohes oder nicht durchgegartes Fleisch</li>
+                  <li>• Roher Fisch und Meerestiere</li>
+                  <li>• Rohmilch und Rohmilchkäse</li>
+                  <li>• Rohe Eier und daraus hergestellte Speisen</li>
+                  <li>• Alkohol (komplett tabu)</li>
+                  <li>• Koffein (max. 200 mg/Tag)</li>
+                </ul>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-lg font-semibold mb-4 text-sage-green">Grundlagen für Wohlbefinden</h3>
+                <ul class="space-y-2 text-sm">
+                  <li>• 1,5-2 Liter Wasser/Tee täglich</li>
+                  <li>• Ausreichend Schlaf und Pausen</li>
+                  <li>• Regelmäßige Mahlzeiten</li>
+                  <li>• Entspannungstechniken</li>
+                  <li>• Spaziergänge an frischer Luft</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="mt-12">
+              <img src="https://kimi-web-img.moonshot.cn/img/momallie.de/1c207904751ce34597d094aae953cfe7f82d36aa.jpg" alt="Gesunde Lebensmittel für Schwangere mit Gemüse und Obst" class="w-full h-64 object-cover rounded-lg shadow-lg" size="medium" aspect="wide" style="photo" query="schwangerschaft ernährung gesunde lebensmittel" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Exercise &amp; Fitness Section -->
+      <section id="exercise-fitness" class="section-anchor py-16 bg-gray-50">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Bewegung und Fitness in der Schwangerschaft</h2>
+
+            <div class="highlight-box">
+              <p class="text-lg mb-4">
+                Regelmäßige Bewegung in der Schwangerschaft ist für die meisten Frauen nicht nur sicher, sondern auch sehr empfehlenswert. Sie kann viele Vorteile für dich und dein Baby bieten, von der Linderung typischer Beschwerden bis zur Stärkung der psychischen Gesundheit.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Geeignete Sportarten</h3>
+                <div class="space-y-4">
+                  <div class="flex items-center p-3 bg-gray-50 rounded-lg">
+                    <i class="fas fa-pray text-soft-coral text-xl mr-4"></i>
+                    <div>
+                      <span class="font-medium">Schwangerschaftsyoga</span>
+                      <p class="text-sm text-gray-600">Sanfte Dehnung und Entspannung</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center p-3 bg-gray-50 rounded-lg">
+                    <i class="fas fa-walking text-soft-coral text-xl mr-4"></i>
+                    <div>
+                      <span class="font-medium">Walking</span>
+                      <p class="text-sm text-gray-600">Gelenkschonendes Ausdauertraining</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center p-3 bg-gray-50 rounded-lg">
+                    <i class="fas fa-swimmer text-soft-coral text-xl mr-4"></i>
+                    <div>
+                      <span class="font-medium">Schwimmen &amp; Aquafitness</span>
+                      <p class="text-sm text-gray-600">Entlastet Gelenke, stärkt Muskulatur</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center p-3 bg-gray-50 rounded-lg">
+                    <i class="fas fa-bicycle text-soft-coral text-xl mr-4"></i>
+                    <div>
+                      <span class="font-medium">Heimtrainer</span>
+                      <p class="text-sm text-gray-600">Sicheres Radfahren ohne Sturzgefahr</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Vorteile von Bewegung</h3>
+                <ul class="space-y-3">
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-sage-green mt-1 mr-3"></i>
+                    <span>Lindert Rückenschmerzen und Verstopfung</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-sage-green mt-1 mr-3"></i>
+                    <span>Stärkt Rücken- und Beckenbodenmuskulatur</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-sage-green mt-1 mr-3"></i>
+                    <span>Fördert Durchblutung und Sauerstoffversorgung</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-sage-green mt-1 mr-3"></i>
+                    <span>Senkt Risiko für Schwangerschaftsdiabetes</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-sage-green mt-1 mr-3"></i>
+                    <span>Baut Stress ab und hebt die Stimmung</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-sage-green mt-1 mr-3"></i>
+                    <span>Beschleunigt Erholung nach der Geburt</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card-elegant p-6 mt-8">
+              <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Anpassungen für jedes Trimester</h3>
+              <div class="grid md:grid-cols-3 gap-6">
+                <div class="text-center">
+                  <div class="w-16 h-16 bg-soft-coral rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">1</span>
+                  </div>
+                  <h4 class="font-semibold text-deep-navy mb-2">1. Trimester</h4>
+                  <p class="text-sm text-gray-600">Ähnlich aktiv wie vorher, aber auf Müdigkeit und Übelkeit achten. Auf den Körper hören und Ruhe gönnen, wenn nötig.</p>
+                </div>
+                <div class="text-center">
+                  <div class="w-16 h-16 bg-sage-green rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">2</span>
+                  </div>
+                  <h4 class="font-semibold text-deep-navy mb-2">2. Trimester</h4>
+                  <p class="text-sm text-gray-600">Viele Frauen fühlen sich am fittesten. Regelmäßige Aktivität möglich, aber lange Rückenlagen vermeiden.</p>
+                </div>
+                <div class="text-center">
+                  <div class="w-16 h-16 bg-muted-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white font-bold text-xl">3</span>
+                  </div>
+                  <h4 class="font-semibold text-deep-navy mb-2">3. Trimester</h4>
+                  <p class="text-sm text-gray-600">Besonders gelenkschonende, sichere Sportarten wählen. Sprünge und ruckartige Bewegungen vermeiden.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mental Health Section -->
+      <section id="mental-health" class="section-anchor py-16 bg-white">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Psychische Gesundheit und Wohlbefinden</h2>
+
+            <div class="highlight-box">
+              <p class="text-lg mb-4">
+                Die Schwangerschaft ist eine Zeit intensiver emotionaler und körperlicher Veränderungen. Bis zu <strong>20 Prozent der werdenden Mütter sind von depressiven Verstimmungen und bis zu 25 Prozent von Ängsten betroffen</strong>
+                <a href="https://www.klinikum.uni-heidelberg.de/newsroom/angst-und-depression-in-der-schwangerschaft-erkennen/" class="citation-link" target="_blank">[78]</a>
+                <a href="https://www.klinikum.uni-heidelberg.de/frauenklinik-zentrum/frauenheilkunde-und-geburtshilfe/forschung/schwangerschaft-geburtshilfe/psyche-schwangerschaft" class="citation-link" target="_blank">[90]</a>. Diese Reaktionen sind normal und sollten nicht als Schwäche ausgelegt werden.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Häufige Herausforderungen</h3>
+                <div class="space-y-4">
+                  <div class="flex items-start">
+                    <i class="fas fa-cloud text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Stimmungsschwankungen</span>
+                      <p class="text-sm text-gray-600">Hormonelle Umstellungen können zu emotionaler Instabilität führen</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-exclamation-triangle text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Ängste und Sorgen</span>
+                      <p class="text-sm text-gray-600">Um Gesundheit des Babys, Geburt oder neue Verantwortung</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-bed text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Schlafstörungen</span>
+                      <p class="text-sm text-gray-600">Körperliche Beschwerden und Gedankenkreisen</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-heart text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Tokophobie</span>
+                      <p class="text-sm text-gray-600">Starke Angst vor der Geburt (ca. 6% der Schwangeren)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Bewältigungsstrategien</h3>
+                <ul class="space-y-3">
+                  <li class="flex items-start">
+                    <i class="fas fa-comments text-sage-green mt-1 mr-3"></i>
+                    <span>Offene Gespräche mit Partner, Familie oder Freunden</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-users text-sage-green mt-1 mr-3"></i>
+                    <span>Austausch mit anderen werdenden Eltern</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-user-md text-sage-green mt-1 mr-3"></i>
+                    <span>Professionelle Beratung durch Hebamme oder Therapeuten</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-brain text-sage-green mt-1 mr-3"></i>
+                    <span>Achtsamkeitsübungen und Meditation</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-spa text-sage-green mt-1 mr-3"></i>
+                    <span>Progressive Muskelentspannung</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-lungs text-sage-green mt-1 mr-3"></i>
+                    <span>Atemübungen aus Geburtsvorbereitungskursen</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="mt-12">
+              <img src="https://kimi-web-img.moonshot.cn/img/yogawerkstatt.at/1361cd7cf9a68a397ccd15e8a1b0cfa7d396275d.jpeg" alt="Schwangere Frau meditiert in natürlicher Umgebung" class="w-full h-64 object-cover rounded-lg shadow-lg" size="medium" aspect="wide" style="photo" query="schwangere Frau Meditation Natur" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Childbirth Section -->
+      <section id="childbirth" class="section-anchor py-16 bg-gray-50">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Entbindung: Von natürlicher Geburt bis medizinische Eingriffe</h2>
+
+            <div class="highlight-box">
+              <p class="text-lg mb-4">
+                In Deutschland haben Schwangere, sofern keine besonderen Risiken vorliegen, die <strong>freie Wahl zwischen einer Hausgeburt, einer Geburt im Geburtshaus oder einer Entbindung im Krankenhaus</strong>
+                <a href="http://www.margit-nebel.de/03_Geburt/geburt.html" class="citation-link" target="_blank">[185]</a>. Es ist jedoch wichtig zu wissen, dass nur etwa <strong>acht Prozent der gesunden Schwangeren eine Geburt ohne medizinisches Eingreifen erleben</strong>
+                <a href="https://www.gesundheitsforschung-bmftr.de/de/naturliche-geburt-in-der-klinik-ganz-ohne-arzt-hebammenkreisssale-machen-es-moglich-2738.php" class="citation-link" target="_blank">[123]</a>.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Natürliche Geburtsmethoden</h3>
+                <div class="space-y-4">
+                  <div class="border-l-4 border-soft-coral pl-4">
+                    <h4 class="font-semibold text-deep-navy">Hausgeburt</h4>
+                    <p class="text-sm text-gray-600">Geburt in vertrauter Umgebung mit vertrauter Hebamme</p>
+                  </div>
+                  <div class="border-l-4 border-sage-green pl-4">
+                    <h4 class="font-semibold text-deep-navy">Geburtshaus</h4>
+                    <p class="text-sm text-gray-600">Wohnliche Atmosphäre mit medizinischer Grundausstattung</p>
+                  </div>
+                  <div class="border-l-4 border-muted-gold pl-4">
+                    <h4 class="font-semibold text-deep-navy">Hebammenkreißsaal</h4>
+                    <p class="text-sm text-gray-600">Natürliche Geburt in sicherer Krankenhausumgebung</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Medizinische Eingriffe</h3>
+                <div class="space-y-4">
+                  <div class="flex items-start">
+                    <i class="fas fa-procedures text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Kaiserschnitt (Sectio)</span>
+                      <p class="text-sm text-gray-600">Operative Entbindung bei medizinischer Indikation oder auf Wunsch (ca. 30% der Geburten)</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-syringe text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Geburtseinleitung</span>
+                      <p class="text-sm text-gray-600">Medikamentöse Auslösung der Wehen bei Überschreitung des Termins oder medizinischer Notwendigkeit</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-tools text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Geburtshilfliche Instrumente</span>
+                      <p class="text-sm text-gray-600">Saugglocke oder Geburtszange bei stagnierendem Geburtsverlauf</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-elegant p-6 mt-8">
+              <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Schmerzmanagement</h3>
+              <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                  <h4 class="font-semibold text-deep-navy mb-3">Medikamentöse Methoden</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li>• <strong>Periduralanästhesie (PDA):</strong> Sehr effektive Schmerzlinderung durch Betäubung</li>
+                    <li>• <strong>Lachgas-Sauerstoff-Gemisch:</strong> Leichte schmerzlindernde Wirkung, selbst applizierbar</li>
+                    <li>• <strong>Pethidin-Spritze:</strong> Schmerz- und wehenhemmendes Mittel</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-deep-navy mb-3">Nicht-medikamentöse Methoden</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li>• Atemtechniken und Entspannungsübungen</li>
+                    <li>• Bewegung und verschiedene Gebärpositionen</li>
+                    <li>• Massagen und Akupunktur</li>
+                    <li>• Geburt im Wasser</li>
+                    <li>• Hypnobirthing (Selbsthypnose)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-elegant p-6 mt-8">
+              <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Die Rolle der Hebamme</h3>
+              <p class="text-gray-700 mb-4">
+                Die Hebamme spielt eine <strong>zentrale und unverzichtbare Rolle während der gesamten Geburt</strong>. Sie ist nicht nur eine medizinische Fachkraft, sondern vor allem auch eine einfühlsame Begleiterin, die dich unterstützt, ermutigt und berät.
+              </p>
+              <div class="grid md:grid-cols-3 gap-6">
+                <div class="text-center">
+                  <i class="fas fa-clipboard-check text-soft-coral text-2xl mb-3"></i>
+                  <h4 class="font-medium text-deep-navy">Überwachung</h4>
+                  <p class="text-sm text-gray-600">Kontrolle von Herztönen und Wehentätigkeit</p>
+                </div>
+                <div class="text-center">
+                  <i class="fas fa-hands-helping text-soft-coral text-2xl mb-3"></i>
+                  <h4 class="font-medium text-deep-navy">Unterstützung</h4>
+                  <p class="text-sm text-gray-600">Hilfe bei Schmerzbewältigung und Positionen</p>
+                </div>
+                <div class="text-center">
+                  <i class="fas fa-baby text-soft-coral text-2xl mb-3"></i>
+                  <h4 class="font-medium text-deep-navy">Erstversorgung</h4>
+                  <p class="text-sm text-gray-600">Versorgung des Neugeborenen und Hilfe beim ersten Anlegen</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Postpartum Section -->
+      <section id="postpartum" class="section-anchor py-16 bg-white">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Nach der Geburt: Wochenbett und Genesung</h2>
+
+            <div class="highlight-box">
+              <p class="text-lg mb-4">
+                Das Wochenbett, die ersten 6 bis 8 Wochen nach der Geburt, ist eine Phase der körperlichen und seelischen Regeneration für die Mutter <a href="https://www.nutricia.de/med/heb/fachwissen/wochenbett.html" class="citation-link" target="_blank">[170]</a>. Der Körper bildet sich von den Strapazen der Schwangerschaft und Geburt zurück.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Körperliche Erholung</h3>
+                <div class="space-y-4">
+                  <div class="flex items-start">
+                    <i class="fas fa-tint text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Wochenfluss (Lochien)</span>
+                      <p class="text-sm text-gray-600">Dauert 4-6 Wochen, ändert sich in Farbe und Stärke</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-utensils text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Nachwehen</span>
+                      <p class="text-sm text-gray-600">Fördern Rückbildung der Gebärmutter, oft schmerzhafter bei weiteren Geburten</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-band-aid text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Heilung von Geburtsverletzungen</span>
+                      <p class="text-sm text-gray-600">Dammriss/-schnitt oder Kaiserschnittnaht benötigen sorgfältige Pflege</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Psychische Gesundheit</h3>
+                <div class="space-y-4">
+                  <div class="p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded-r-lg">
+                    <h4 class="font-semibold text-deep-navy mb-2">Babyblues</h4>
+                    <p class="text-sm text-gray-600">Stimmungsschwankungen in den ersten Tagen, hormonell bedingt, verschwindet normalerweise von selbst</p>
+                  </div>
+                  <div class="p-4 bg-red-50 border-l-4 border-red-400 rounded-r-lg">
+                    <h4 class="font-semibold text-deep-navy mb-2">Postpartale Depression</h4>
+                    <p class="text-sm text-gray-600">Ernstzunehmende Erkrankung, die professionelle Hilfe erfordert (ca. 15% der Mütter)</p>
+                  </div>
+                  <div class="p-4 bg-green-50 border-l-4 border-green-400 rounded-r-lg">
+                    <h4 class="font-semibold text-deep-navy mb-2">Unterstützung</h4>
+                    <p class="text-sm text-gray-600">Partner, Familie und professionelle Helfer sind wichtig für die Erholung</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-elegant p-6 mt-8">
+              <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Unterstützung durch Partner und Familie</h3>
+              <div class="grid md:grid-cols-3 gap-6">
+                <div class="text-center">
+                  <i class="fas fa-home text-soft-coral text-2xl mb-3"></i>
+                  <h4 class="font-medium text-deep-navy">Haushalt</h4>
+                  <p class="text-sm text-gray-600">Übernahme von Hausarbeiten und Mahlzeitenzubereitung</p>
+                </div>
+                <div class="text-center">
+                  <i class="fas fa-heart text-soft-coral text-2xl mb-3"></i>
+                  <h4 class="font-medium text-deep-navy">Emotional</h4>
+                  <p class="text-sm text-gray-600">Zuhören, Verständnis zeigen, emotionale Stütze sein</p>
+                </div>
+                <div class="text-center">
+                  <i class="fas fa-baby text-soft-coral text-2xl mb-3"></i>
+                  <h4 class="font-medium text-deep-navy">Babybetreuung</h4>
+                  <p class="text-sm text-gray-600">Mithilfe bei Babypflege, Kuscheln, Spaziergängen</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-12">
+              <img src="https://kimi-web-img.moonshot.cn/img/cindyundkay.de/22ae521aec0ae4942fce7634793c12966498432f.jpg" alt="Mutter mit Baby im Wochenbett, entspannte Atmosphäre" class="w-full h-64 object-cover rounded-lg shadow-lg" size="medium" aspect="wide" style="photo" query="Mutter Baby Wochenbett" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newborn Care Section -->
+      <section id="newborn-care" class="section-anchor py-16 bg-gray-50">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Neugeborenenpflege: Die ersten Schritte mit deinem Baby</h2>
+
+            <div class="grid md:grid-cols-3 gap-6 mt-12">
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-lg font-semibold mb-4 text-sage-green">Grundversorgung</h3>
+                <ul class="space-y-3 text-sm">
+                  <li class="flex items-start">
+                    <i class="fas fa-baby text-soft-coral mt-1 mr-3"></i>
+                    <span><strong>Wickeln:</strong> Regelmäßig wechseln, mit Wasser oder Feuchttüchern reinigen</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-tshirt text-soft-coral mt-1 mr-3"></i>
+                    <span><strong>Anziehen:</strong> Eine Schicht mehr als Erwachsene, Haut warm und trocken</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-shower text-soft-coral mt-1 mr-3"></i>
+                    <span><strong>Baden:</strong> 37°C warmes Wasser, milde Waschlotionen</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-band-aid text-soft-coral mt-1 mr-3"></i>
+                    <span><strong>Nabelpflege:</strong> Trocken und sauber halten bis er abfällt</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-lg font-semibold mb-4 text-sage-green">Ernährung</h3>
+                <div class="space-y-4">
+                  <div class="p-4 bg-blue-50 rounded-lg">
+                    <h4 class="font-semibold text-deep-navy mb-2">Stillen</h4>
+                    <p class="text-sm text-gray-600">Muttermilch ist beste Nahrung, 8-12 Mal/24h anlegen, auf korrekte Technik achten</p>
+                  </div>
+                  <div class="p-4 bg-green-50 rounded-lg">
+                    <h4 class="font-semibold text-deep-navy mb-2">Flaschennahrung</h4>
+                    <p class="text-sm text-gray-600">Hygiene beachten, Fläschchen sterilisieren, Pre-Nahrung verwenden</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-lg font-semibold mb-4 text-sage-green">Schlaf &amp; Sicherheit</h3>
+                <ul class="space-y-2 text-sm">
+                  <li>• 16-18 Stunden Schlaf/Tag (nicht am Stück)</li>
+                  <li>• Rückenlage auf fester Matratze</li>
+                  <li>• Kein Kopfkissen, Nestchen oder Kuscheltiere</li>
+                  <li>• Raumtemperatur 16-18°C</li>
+                  <li>• Schlafsack statt Decke</li>
+                  <li>• Rauchfreie Umgebung</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card-elegant p-6 mt-8">
+              <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Wann du medizinische Hilfe suchen solltest</h3>
+              <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                  <h4 class="font-semibold text-deep-navy mb-3">Akute Warnzeichen</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li>• Fieber über 38°C (rektal gemessen)</li>
+                    <li>• Apathie oder schwere Weckbarkeit</li>
+                    <li>• Atembeschwerden (schnell, röchelnd)</li>
+                    <li>• Nahrungsverweigerung</li>
+                    <li>• Anhaltendes, schrilles Schreien</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-deep-navy mb-3">Weitere Warnzeichen</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li>• Starkes Erbrechen oder Durchfall</li>
+                    <li>• Krampfanfälle</li>
+                    <li>• Auffällige Hautfarbe (blass, bläulich, gelb)</li>
+                    <li>• Vorgewölbte oder eingefallene Fontanelle</li>
+                    <li>• Jegliche ernsthafte Sorge der Eltern</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Checklist Section -->
+      <section id="checklist" class="section-anchor py-16 bg-white">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Deine Wochenbett-Checkliste</h2>
+
+            <div class="highlight-box">
+              <p class="text-lg mb-4">
+                Um die Zeit nach der Geburt so entspannt wie möglich zu gestalten, ist eine gute Vorbereitung essentiell. Diese Checkliste sollte idealerweise etwa drei bis vier Wochen vor dem errechneten Geburtstermin abgearbeitet sein <a href="https://www.babyartikel.de/magazin/wochenbett-checkliste" class="citation-link" target="_blank">[551]</a>.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Für dich selbst</h3>
+                <div class="space-y-4">
+                  <div class="flex items-start">
+                    <i class="fas fa-tshirt text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Wochenbett-Binden &amp; Netzhöschen</span>
+                      <p class="text-xs text-gray-600">Für den Wochenfluss (keine Tampons!)</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-utensils text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Bequeme (Still-)Kleidung</span>
+                      <p class="text-xs text-gray-600">3-4 Hosen, 4-5 Oberteile, 2-3 Still-BHs</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-pillow text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Stillkissen &amp; Brustwarzensalbe</span>
+                      <p class="text-xs text-gray-600">Für entspanntes Stillen und Pflege</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-home text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Matratzenschoner</span>
+                      <p class="text-xs text-gray-600">Für unerwartete Blutungen oder Milch</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-snowflake text-soft-coral mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Gel-Kühlpacks</span>
+                      <p class="text-xs text-gray-600">Für eventuellen Milchstau</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Für dein Baby</h3>
+                <div class="space-y-4">
+                  <div class="flex items-start">
+                    <i class="fas fa-baby text-sage-green mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Windeln &amp; Pflegeprodukte</span>
+                      <p class="text-xs text-gray-600">Größe 1, Feuchttücher, Wundschutzcreme</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-hand-sparkles text-sage-green mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Spucktücher</span>
+                      <p class="text-xs text-gray-600">Mullwindeln sind vielseitig einsetzbar</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-bath text-sage-green mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Badeutensilien</span>
+                      <p class="text-xs text-gray-600">Babywaschlappen, milde Waschlotion</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start">
+                    <i class="fas fa-baby-bottle text-sage-green mt-1 mr-3"></i>
+                    <div>
+                      <span class="font-medium">Falls nicht gestillt wird</span>
+                      <p class="text-xs text-gray-600">Fläschchen, Pre-Nahrung, Sterilisator</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-elegant p-6 mt-8">
+              <h3 class="serif-display text-xl font-semibold mb-4 text-sage-green">Organisation für die ganze Familie</h3>
+              <div class="grid md:grid-cols-3 gap-6">
+                <div class="text-center">
+                  <i class="fas fa-utensils text-soft-coral text-2xl mb-3"></i>
+                  <h4 class="font-medium text-deep-navy">Verpflegung</h4>
+                  <ul class="text-sm text-gray-600 mt-2 space-y-1">
+                    <li>• Essen vorkochen und einfrieren</li>
+                    <li>• Vorrat anlegen</li>
+                    <li>• Mikrowellengeeignete Behälter</li>
+                  </ul>
+                </div>
+                <div class="text-center">
+                  <i class="fas fa-home text-soft-coral text-2xl mb-3"></i>
+                  <h4 class="font-medium text-deep-navy">Haushalt</h4>
+                  <ul class="text-sm text-gray-600 mt-2 space-y-1">
+                    <li>• Unparfümiertes Waschpulver</li>
+                    <li>• Antibakterielle Handseife</li>
+                    <li>• Putzplan erstellen</li>
+                  </ul>
+                </div>
+                <div class="text-center">
+                  <i class="fas fa-users text-soft-coral text-2xl mb-3"></i>
+                  <h4 class="font-medium text-deep-navy">Unterstützung</h4>
+                  <ul class="text-sm text-gray-600 mt-2 space-y-1">
+                    <li>• Aufgaben verteilen</li>
+                    <li>• Termine koordinieren</li>
+                    <li>• Geschwisterkinder einbeziehen</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQs Section -->
+      <section id="faqs" class="section-anchor py-16 bg-gray-50">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Häufig gestellte Fragen</h2>
+
+            <div class="space-y-6">
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-lg font-semibold mb-3 text-sage-green">FAQ 1: Perinealpflege nach der Geburt</h3>
+                <div class="space-y-3">
+                  <p class="font-medium text-deep-navy">Frage: Wie pflege ich meinen Intimbereich und eventuelle Geburtsverletzungen nach der Geburt richtig?</p>
+                  <div class="bg-gray-50 p-4 rounded-lg">
+                    <p class="text-gray-700">Antwort: Nach jedem Toilettengang mit lauwarmem Wasser abspülen (z.B. mit Peri Bottle), vorsichtig mit weichem Toilettenpapier abtupfen. Luft an die Naht lassen, um Heilung zu fördern. Duschen ist jederzeit möglich, Vollbäder etwa zwei Wochen nach der Geburt. Bei starken Schmerzen, Rötungen oder unangenehm riechendem Wochenfluss sofort Hebamme oder Ärztin kontaktieren <a href="https://hallohebamme.de/hygiene-im-wochenbett/" class="citation-link" target="_blank">[415]</a>.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-lg font-semibold mb-3 text-sage-green">FAQ 2: Umgang mit Geburtsängsten</h3>
+                <div class="space-y-3">
+                  <p class="font-medium text-deep-navy">Frage: Ich habe große Angst vor der Geburt. Was kann ich tun, um meine Ängste zu bewältigen?</p>
+                  <div class="bg-gray-50 p-4 rounded-lg">
+                    <p class="text-gray-700">Antwort: Sprich offen mit deiner Hebamme oder Ärztin über deine Sorgen. Besuche einen Geburtsvorbereitungskurs, lerne Entspannungstechniken wie Atemübungen und Meditation. Informiere dich über verschiedene Geburtsmethoden und Schmerzmanagement-Optionen. Erstelle einen Geburtsplan, bleibe aber flexibel. Wenn die Ängste sehr stark sind, kann auch eine psychologische Beratung sinnvoll sein.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-lg font-semibold mb-3 text-sage-green">FAQ 3: Stillen in den ersten Tagen</h3>
+                <div class="space-y-3">
+                  <p class="font-medium text-deep-navy">Frage: Was muss ich in den ersten Tagen beim Stillen beachten, damit es gut klappt?</p>
+                  <div class="bg-gray-50 p-4 rounded-lg">
+                    <p class="text-gray-700">Antwort: Baby 8-12 Mal in 24 Stunden anlegen, auch nachts. Auf korrekte Anlegetechnik achten: Baby sollte Brustwarze und Warzenhof erfassen. Bei Schmerzen Ansaugen unterbrechen und neu versuchen. Brustwarzensalbe bei wunden Brustwarzen verwenden <a href="https://www.babyartikel.de/magazin/wochenbett-checkliste" class="citation-link" target="_blank">[403]</a>. Milcheinschuss erfolgt zwischen 2.-5. Tag, davor reicht nährstoffreiches Kolostrum. Ausreichend trinken (mind. 2 Liter/Tag) und Unterstützung von Hebamme oder Stillberaterin holen.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-elegant p-6">
+                <h3 class="serif-display text-lg font-semibold mb-3 text-sage-green">FAQ 4: Rückbildungsgymnastik</h3>
+                <div class="space-y-3">
+                  <p class="font-medium text-deep-navy">Frage: Ab wann kann oder sollte ich nach der Geburt mit Rückbildungsgymnastik beginnen?</p>
+                  <div class="bg-gray-50 p-4 rounded-lg">
+                    <p class="text-gray-700">Antwort: Nach unkomplizierter vaginaler Geburt kannst du mit leichten Beckenbodenübungen schon nach wenigen Tagen beginnen, sobald du dich dazu bereit fühlst. Nach Kaiserschnitt oder Komplikationen Rücksprache mit Ärztin oder Hebamme halten (meist 6-8 Wochen warten). Rückbildungskurs (6-8 Wochen nach Geburt) mit Hebamme oder Physiotherapeutin ist sehr zu empfehlen. Vermeide erstmal anstrengende Belastungen und intensive Bauchmuskelübungen.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Conclusion Section -->
+      <section id="conclusion" class="section-anchor py-16 bg-white">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto text-center">
+            <h2 class="serif-display text-4xl font-bold mb-8 text-deep-navy">Ein neues Kapitel beginnt – Du hast es geschafft!</h2>
+
+            <div class="highlight-box text-left mb-12">
+              <p class="text-lg mb-4">
+                Du hast nun viel Wissen gesammelt und bist gut vorbereitet für die Reise, die vor dir liegt. Eine Schwangerschaft und die Geburt eines Kindes sind einzigartige Erfahrungen, die das Leben auf den Kopf stellen und gleichzeitig unermesslich bereichern.
+              </p>
+              <p class="text-gray-700">
+                Es ist normal, sich manchmal unsicher oder überfordert zu fühlen. Aber du bist stärker, als du denkst, und du wirst deinen Weg finden. Vertraue auf deine Instinkte und scheue dich nicht, Unterstützung anzunehmen.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+              <div class="card-elegant p-6">
+                <i class="fas fa-heart text-soft-coral text-3xl mb-4"></i>
+                <h3 class="serif-display text-lg font-semibold mb-3 text-sage-green">Vertrauen</h3>
+                <p class="text-sm text-gray-600">Vertraue auf deine Instinkte und deinen Körper. Du bist stärker, als du denkst.</p>
+              </div>
+              <div class="card-elegant p-6">
+                <i class="fas fa-hands-helping text-soft-coral text-3xl mb-4"></i>
+                <h3 class="serif-display text-lg font-semibold mb-3 text-sage-green">Unterstützung</h3>
+                <p class="text-sm text-gray-600">Nimm Hilfe an und suche Unterstützung, wenn du sie brauchst. Du bist nicht allein.</p>
+              </div>
+              <div class="card-elegant p-6">
+                <i class="fas fa-star text-soft-coral text-3xl mb-4"></i>
+                <h3 class="serif-display text-lg font-semibold mb-3 text-sage-green">Genießen</h3>
+                <p class="text-sm text-gray-600">Genieße die besonderen Momente und die tiefe Liebe, die mit einem Kind ins Leben tritt.</p>
+              </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-soft-coral/10 to-sage-green/10 p-8 rounded-lg mb-12">
+              <h3 class="serif-display text-2xl font-semibold mb-4 text-deep-navy">Teile deine Erfahrungen</h3>
+              <p class="text-gray-700 mb-6">
+                Welcher Moment in deiner Schwangerschaft war bisher der aufregendste oder berührendste für dich?
+                Und worauf freust du dich am meisten, wenn dein Baby da ist?
+              </p>
+              <div class="flex flex-wrap justify-center gap-4">
+                <button class="bg-soft-coral text-white px-6 py-3 rounded-lg hover:bg-opacity-90 transition-all">
+                  <i class="fas fa-comment mr-2"></i>Kommentar hinterlassen
+                </button>
+                <button class="bg-sage-green text-white px-6 py-3 rounded-lg hover:bg-opacity-90 transition-all">
+                  <i class="fas fa-envelope mr-2"></i>Newsletter abonnieren
+                </button>
+                <button class="bg-muted-gold text-white px-6 py-3 rounded-lg hover:bg-opacity-90 transition-all">
+                  <i class="fas fa-share mr-2"></i>Teilen
+                </button>
+              </div>
+            </div>
+
+            <div class="text-center">
+              <img src="https://kimi-web-img.moonshot.cn/img/image.eltern.de/5daae25313d5c6d98fd71b8ecfc23cb647deaa20.jpg" alt="Mutter hält ihr Neugeborenes glücklich im Arm" class="w-full max-w-2xl mx-auto h-64 object-cover rounded-lg shadow-lg" size="medium" aspect="wide" style="photo" query="glückliche Mutter mit Neugeborenes" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+        // Smooth scrolling for TOC links
+        document.querySelectorAll('.toc-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Active TOC link highlighting
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.section-anchor');
+            const tocLinks = document.querySelectorAll('.toc-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            tocLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Mobile TOC toggle
+        const tocToggle = document.createElement('button');
+        tocToggle.innerHTML = '<i class="fas fa-bars"></i>';
+        tocToggle.className = 'fixed top-4 left-4 z-50 bg-white p-3 rounded-lg shadow-lg lg:hidden';
+        document.body.appendChild(tocToggle);
+
+        tocToggle.addEventListener('click', function() {
+            const toc = document.querySelector('.toc-fixed');
+            toc.classList.toggle('open');
+        });
+
+        // Close TOC when clicking outside on mobile
+        document.addEventListener('click', function(e) {
+            const toc = document.querySelector('.toc-fixed');
+            if (window.innerWidth <= 1024 && !toc.contains(e.target) && !tocToggle.contains(e.target)) {
+                toc.classList.remove('open');
+            }
+        });
+    </script>
+  
+
+</body></html>
