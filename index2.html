@@ -1,0 +1,1279 @@
+<!DOCTYPE html><html lang="de"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Wichtige Vorsorgeuntersuchungen in der Schwangerschaft – und wann du sie brauchst</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
+    <style>
+        :root {
+            --primary: #7c9885;
+            --secondary: #d8a7b1;
+            --accent: #b3c7a4;
+            --neutral: #f5f5f4;
+            --base: #fafaf9;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #fafaf9 0%, #f5f5f4 100%);
+            overflow-x: hidden;
+            word-wrap: break-word;
+        }
+        
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(124, 152, 133, 0.1) 0%, rgba(216, 167, 177, 0.1) 100%);
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .toc-fixed {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 280px;
+            height: 100vh;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-right: 1px solid #e5e5e5;
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 2rem 1.5rem;
+        }
+        
+        .main-content {
+            margin-left: 280px;
+            min-height: 100vh;
+        }
+        
+        .section-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(124, 152, 133, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .section-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(124, 152, 133, 0.1);
+        }
+        
+        .citation {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dotted var(--primary);
+        }
+        
+        .citation:hover {
+            background: rgba(124, 152, 133, 0.1);
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
+        
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: auto auto;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .bento-hero {
+            grid-row: 1 / 3;
+            position: relative;
+            overflow: hidden;
+            border-radius: 16px;
+        }
+        
+        .bento-summary {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            padding: 2rem;
+            border: 1px solid rgba(124, 152, 133, 0.1);
+        }
+        
+        .toc-link {
+            display: block;
+            padding: 0.5rem 0;
+            color: #525252;
+            text-decoration: none;
+            border-left: 3px solid transparent;
+            padding-left: 1rem;
+            margin-left: -1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .toc-link:hover,
+        .toc-link.active {
+            color: var(--primary);
+            border-left-color: var(--primary);
+            background: rgba(124, 152, 133, 0.05);
+        }
+        
+        .toc-link.sub {
+            font-size: 0.875rem;
+            padding-left: 2rem;
+            margin-left: -1rem;
+        }
+
+        /* Mermaid chart styling */
+        .mermaid-container {
+            display: flex;
+            justify-content: center;
+            min-height: 300px;
+            max-height: 800px;
+            background: #ffffff;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mermaid-container .mermaid {
+            width: 100%;
+            max-width: 100%;
+            height: 100%;
+            cursor: grab;
+            transition: transform 0.3s ease;
+            transform-origin: center center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            touch-action: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        .mermaid-container .mermaid svg {
+            max-width: 100%;
+            height: 100%;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .mermaid-container .mermaid:active {
+            cursor: grabbing;
+        }
+
+        .mermaid-container.zoomed .mermaid {
+            height: 100%;
+            width: 100%;
+            cursor: grab;
+        }
+
+        .mermaid-controls {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            display: flex;
+            gap: 10px;
+            z-index: 20;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 8px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .mermaid-control-btn {
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            padding: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: #374151;
+            font-size: 14px;
+            min-width: 36px;
+            height: 36px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mermaid-control-btn:hover {
+            background: #f8fafc;
+            border-color: #3b82f6;
+            color: #3b82f6;
+            transform: translateY(-1px);
+        }
+
+        .mermaid-control-btn:active {
+            transform: scale(0.95);
+        }
+        
+        /* Enhanced Mermaid node styling for better contrast */
+        .mermaid .node rect,
+        .mermaid .node circle,
+        .mermaid .node ellipse,
+        .mermaid .node polygon {
+            stroke-width: 2px !important;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+        }
+        
+        .mermaid .node text {
+            font-weight: 600 !important;
+            font-size: 14px !important;
+            text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+        }
+        
+        .mermaid .edgePath path {
+            stroke-width: 2px !important;
+            stroke: #6b7280 !important;
+        }
+        
+        .mermaid .edgeLabel {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            border-radius: 6px !important;
+            padding: 4px 8px !important;
+            border: 1px solid #e5e7eb !important;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+        }
+        
+        /* Custom node colors with high contrast */
+        .mermaid .node:nth-child(4n+1) rect,
+        .mermaid .node:nth-child(4n+1) circle,
+        .mermaid .node:nth-child(4n+1) ellipse,
+        .mermaid .node:nth-child(4n+1) polygon {
+            fill: #7c9885 !important;
+            stroke: #5a7a6a !important;
+        }
+        
+        .mermaid .node:nth-child(4n+1) text {
+            fill: #ffffff !important;
+        }
+        
+        .mermaid .node:nth-child(4n+2) rect,
+        .mermaid .node:nth-child(4n+2) circle,
+        .mermaid .node:nth-child(4n+2) ellipse,
+        .mermaid .node:nth-child(4n+2) polygon {
+            fill: #d8a7b1 !important;
+            stroke: #c68b97 !important;
+        }
+        
+        .mermaid .node:nth-child(4n+2) text {
+            fill: #1f2937 !important;
+        }
+        
+        .mermaid .node:nth-child(4n+3) rect,
+        .mermaid .node:nth-child(4n+3) circle,
+        .mermaid .node:nth-child(4n+3) ellipse,
+        .mermaid .node:nth-child(4n+3) polygon {
+            fill: #b3c7a4 !important;
+            stroke: #95b085 !important;
+        }
+        
+        .mermaid .node:nth-child(4n+3) text {
+            fill: #1f2937 !important;
+        }
+        
+        .mermaid .node:nth-child(4n+4) rect,
+        .mermaid .node:nth-child(4n+4) circle,
+        .mermaid .node:nth-child(4n+4) ellipse,
+        .mermaid .node:nth-child(4n+4) polygon {
+            fill: #e9d8a6 !important;
+            stroke: #d4bc7c !important;
+        }
+        
+        .mermaid .node:nth-child(4n+4) text {
+            fill: #1f2937 !important;
+        }
+        
+        @media (max-width: 1024px) {
+            .toc-fixed {
+                display: none;
+            }
+            .main-content {
+                margin-left: 0;
+            }
+            .bento-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto auto auto;
+            }
+            .bento-hero {
+                grid-row: 1;
+            }
+
+            .mermaid-control-btn:not(.reset-zoom) {
+                display: none;
+            }
+            .mermaid-controls {
+                top: auto;
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .bento-grid {
+                gap: 1rem;
+            }
+            
+            .bento-hero {
+                min-height: 300px;
+            }
+            
+            .bento-hero .absolute h1 {
+                font-size: 2.5rem;
+            }
+            
+            .bento-hero .absolute p {
+                font-size: 1rem;
+            }
+            
+            .bento-summary {
+                padding: 1.5rem;
+            }
+            
+            section {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .bento-hero .absolute h1 {
+                font-size: 2rem;
+            }
+            
+            .bento-hero .absolute p {
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 390px) {
+            .bento-hero .absolute h1 {
+                font-size: 1.8rem;
+            }
+            
+            .bento-hero .absolute p {
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+  </head>
+
+  <body class="text-stone-800">
+    <!-- Fixed Table of Contents -->
+    <nav class="toc-fixed">
+      <h3 class="serif text-lg font-semibold text-stone-800 mb-4">Inhaltsverzeichnis</h3>
+      <a href="#hero" class="toc-link">Einleitung</a>
+      <a href="#faq" class="toc-link">Häufige Fragen</a>
+      <a href="#conclusion" class="toc-link">Abschluss</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Hero Section -->
+      <section id="hero" class="px-8 py-12">
+        <div class="max-w-7xl mx-auto">
+          <div class="bento-grid">
+            <!-- Hero Image &amp; Title -->
+            <div class="bento-hero hero-gradient relative">
+              <img src="https://kimi-web-img.moonshot.cn/img/s.zentrum-der-gesundheit.de/7a165f6cdbb68a5ead1fbc14e696b3d19bbc1a08" alt="Schwangere Frau bei Ultraschalluntersuchung" class="w-full h-full object-cover opacity-80" size="large" aspect="wide" style="photo" query="schwangere frau ultraschall" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+              <div class="absolute inset-0 bg-gradient-to-br from-stone-900/30 to-transparent"></div>
+              <div class="absolute inset-0 flex items-center justify-center p-8">
+                <div class="text-center text-white">
+                  <h1 class="serif text-5xl font-bold mb-4 leading-tight">
+                    <span class="italic">Wichtige Vorsorgeuntersuchungen</span>
+                    <br/>
+                    <span class="text-3xl">in der Schwangerschaft</span>
+                  </h1>
+                  <p class="text-xl opacity-90">Dein umfassender Leitfaden für eine gesunde Schwangerschaft</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Key Highlights -->
+            <div class="bento-summary">
+              <h3 class="serif text-xl font-semibold mb-4 text-stone-800">Auf einen Blick</h3>
+              <ul class="space-y-3 text-sm">
+                <li class="flex items-start">
+                  <i class="fas fa-stethoscope text-stone-500 mt-1 mr-3"></i>
+                  <span><strong>10-12 Vorsorgeuntersuchungen</strong> während der Schwangerschaft</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-heartbeat text-stone-500 mt-1 mr-3"></i>
+                  <span><strong>3 Ultraschalluntersuchungen</strong> in den SSW 9-12, 19-22 und 29-32</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-running text-stone-500 mt-1 mr-3"></i>
+                  <span><strong>Moderate Bewegung</strong> fördert Wohlbefinden und Geburtsvorbereitung</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="bento-summary">
+              <h3 class="serif text-xl font-semibold mb-4 text-stone-800">Wichtige Tests</h3>
+              <div class="grid grid-cols-2 gap-4 text-center">
+                <div>
+                  <div class="text-2xl font-bold text-stone-600">24.-28.</div>
+                  <div class="text-xs text-stone-500">SSW: Diabetes-Screening</div>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold text-stone-600">35.-37.</div>
+                  <div class="text-xs text-stone-500">SSW: B-Streptokokken-Test</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Introduction Section -->
+      <section class="px-8 py-12">
+        <div class="max-w-4xl mx-auto">
+          <div class="section-card rounded-2xl p-8 mb-8">
+            <h2 class="serif text-3xl font-bold mb-6 text-gradient">Dein Weg zu einer gesunden Schwangerschaft</h2>
+
+            <div class="prose prose-lg max-w-none">
+              <p class="text-lg leading-relaxed mb-6">
+                Eine Schwangerschaft ist eine aufregende Zeit voller Vorfreude, aber auch voller neuer Fragen und Unsicherheiten. Viele werdende Mütter fragen sich, ob sie alles richtig machen und was sie tun können, um die Gesundheit ihres Babys und ihre eigene zu schützen.
+              </p>
+
+              <div class="bg-stone-50 border-l-4 border-stone-400 p-6 my-8">
+                <p class="text-base italic">
+                  &#34;Regelmäßige Vorsorgeuntersuchungen sind entscheidend, um den Verlauf der Schwangerschaft zu überwachen und mögliche Risiken frühzeitig zu erkennen. Sie bieten Sicherheit und die Gewissheit, dass es dem Baby gut geht.&#34;
+                </p>
+              </div>
+
+              <p class="mb-6">
+                Gleichzeitig ist <strong>Bewegung in der Schwangerschaft</strong> ein wichtiger Faktor für das Wohlbefinden von Mutter und Kind. Regelmäßige, angepasste körperliche Aktivität kann typische Schwangerschaftsbeschwerden lindern, die Stimmung heben und sogar die Geburt vorbereiten
+                <a href="https://www.schwanger.at/artikel/sport-in-der-schwangerschaft.html" class="citation" target="_blank">[59]</a>.
+              </p>
+
+              <h3 class="serif text-2xl font-semibold mt-8 mb-4">Was du in diesem Ratgeber lernen wirst:</h3>
+              <ul class="grid md:grid-cols-2 gap-4 mb-8">
+                <li class="flex items-start">
+                  <i class="fas fa-check text-stone-400 mt-1 mr-3"></i>
+                  <span>Welche Vorsorgeuntersuchungen dir zustehen und wann sie durchgeführt werden sollten</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-stone-400 mt-1 mr-3"></i>
+                  <span>Was bei den einzelnen Untersuchungen genau passiert</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-stone-400 mt-1 mr-3"></i>
+                  <span>Wie du mit Sport und Bewegung deine Schwangerschaft positiv beeinflussen kannst</span>
+                </li>
+                <li class="flex items-start">
+                  <i class="fas fa-check text-stone-400 mt-1 mr-3"></i>
+                  <span>Konkrete Yoga-Übungen, die speziell für Schwangere geeignet sind</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Examination Timeline -->
+      <section class="px-8 py-12 bg-gradient-to-br from-stone-50 to-stone-100">
+        <div class="max-w-6xl mx-auto">
+          <h2 class="serif text-4xl font-bold text-center mb-12 text-gradient">Vorsorgeuntersuchungen im Überblick</h2>
+
+          <!-- Flow Diagram -->
+          <div class="section-card rounded-2xl p-8 mb-12">
+            <h3 class="serif text-2xl font-semibold mb-6 text-stone-800">Schwangerschaftsvorsorge-Ablauf</h3>
+            <div class="mermaid-container">
+              <div class="mermaid-controls">
+                <button class="mermaid-control-btn zoom-in" title="Vergrößern">
+                  <i class="fas fa-search-plus"></i>
+                </button>
+                <button class="mermaid-control-btn zoom-out" title="Verkleinern">
+                  <i class="fas fa-search-minus"></i>
+                </button>
+                <button class="mermaid-control-btn reset-zoom" title="Zurücksetzen">
+                  <i class="fas fa-expand-arrows-alt"></i>
+                </button>
+                <button class="mermaid-control-btn fullscreen" title="Vollbild">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+              <div class="mermaid" id="pregnancy-timeline-chart">
+                flowchart TD
+                A[&#34;Schwangerschaftsfeststellung&#34;] --&gt; B[&#34;Erstuntersuchung
+                <br/>SSW 5-8&#34;]
+                B --&gt; C[&#34;1. Ultraschall
+                <br/>SSW 9-12&#34;]
+                C --&gt; D[&#34;Reguläre Kontrolle
+                <br/>SSW 13-16&#34;]
+                D --&gt; E[&#34;Reguläre Kontrolle
+                <br/>SSW 17-20&#34;]
+                E --&gt; F[&#34;2. Ultraschall
+                <br/>SSW 19-22&#34;]
+                F --&gt; G[&#34;Diabetes-Screening
+                <br/>SSW 24-28&#34;]
+                G --&gt; H[&#34;Reguläre Kontrolle
+                <br/>SSW 25-28&#34;]
+                H --&gt; I[&#34;3. Ultraschall
+                <br/>SSW 29-32&#34;]
+                I --&gt; J[&#34;Hepatitis-B-Test
+                <br/>SSW 30-32&#34;]
+                J --&gt; K[&#34;Kontrollen alle 2 Wochen
+                <br/>ab SSW 32&#34;]
+                K --&gt; L[&#34;B-Streptokokken-Test
+                <br/>SSW 35-37&#34;]
+                L --&gt; M[&#34;Wöchentliche Kontrollen
+                <br/>ab SSW 36&#34;]
+
+                style A fill:#e1f5fe,stroke:#01579b,stroke-width:2px,color:#000
+                style B fill:#fff3e0,stroke:#e65100,stroke-width:2px,color:#000
+                style C fill:#f3e5f5,stroke:#4a148c,stroke-width:2px,color:#000
+                style F fill:#e8f5e8,stroke:#1b5e20,stroke-width:2px,color:#000
+                style G fill:#fff8e1,stroke:#ff6f00,stroke-width:2px,color:#000
+                style I fill:#e0f2f1,stroke:#00695c,stroke-width:2px,color:#000
+                style L fill:#fce4ec,stroke:#ad1457,stroke-width:2px,color:#000
+                style M fill:#f1f8e9,stroke:#33691e,stroke-width:2px,color:#000
+
+                classDef default fill:#f8fafc,stroke:#1f2937,stroke-width:2px,color:#1f2937
+              </div>
+            </div>
+          </div>
+
+          <!-- Examination Schedule Table -->
+          <div class="section-card rounded-2xl p-8">
+            <h3 class="serif text-2xl font-semibold mb-6 text-stone-800">Die 10 regulären Vorsorgeuntersuchungen</h3>
+            <p class="text-sm text-stone-600 mb-6">
+              Die Mutterschaftsrichtlinien in Deutschland sehen eine umfassende medizinische Betreuung während der Schwangerschaft vor, die von den gesetzlichen Krankenkassen übernommen wird
+              <a href="https://www.eltern.de/schwangerschaft/vorsorgeuntersuchung-12354954.html" class="citation" target="_blank">[96]</a>.
+            </p>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm">
+                <thead>
+                  <tr class="border-b-2 border-stone-200">
+                    <th class="text-left py-3 px-4 font-semibold text-stone-800">Zeitpunkt (SSW)</th>
+                    <th class="text-left py-3 px-4 font-semibold text-stone-800">Vorsorgemaßnahme</th>
+                    <th class="text-left py-3 px-4 font-semibold text-stone-800">Wichtige Aspekte</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-stone-200">
+                  <tr class="hover:bg-stone-50">
+                    <td class="py-4 px-4 font-medium">5-8</td>
+                    <td class="py-4 px-4"><strong>Erstuntersuchung</strong></td>
+                    <td class="py-4 px-4 text-xs">Anamnese, gynäkologische Untersuchung, Blut- und Urintests, Mutterpassausstellung</td>
+                  </tr>
+                  <tr class="hover:bg-stone-50">
+                    <td class="py-4 px-4 font-medium">9-12</td>
+                    <td class="py-4 px-4"><strong>Ultraschall I</strong></td>
+                    <td class="py-4 px-4 text-xs">Herzaktivität, Schwangerschaftsalter, Scheitel-Steiß-Länge, Mehrlingsdiagnostik</td>
+                  </tr>
+                  <tr class="hover:bg-stone-50">
+                    <td class="py-4 px-4 font-medium">19-22</td>
+                    <td class="py-4 px-4"><strong>Ultraschall II</strong></td>
+                    <td class="py-4 px-4 text-xs">Organuntersuchung, Wachstumskontrolle, Geschlechtsbestimmung möglich</td>
+                  </tr>
+                  <tr class="hover:bg-stone-50">
+                    <td class="py-4 px-4 font-medium">24-28</td>
+                    <td class="py-4 px-4"><strong>Diabetes-Screening</strong></td>
+                    <td class="py-4 px-4 text-xs">Oraler Glukosetoleranztest (oGTT) zum Ausschluss von Schwangerschaftsdiabetes</td>
+                  </tr>
+                  <tr class="hover:bg-stone-50">
+                    <td class="py-4 px-4 font-medium">29-32</td>
+                    <td class="py-4 px-4"><strong>Ultraschall III</strong></td>
+                    <td class="py-4 px-4 text-xs">Wachstumskontrolle, Kindslage, Fruchtwassermenge, Plazentakontrolle</td>
+                  </tr>
+                  <tr class="hover:bg-stone-50">
+                    <td class="py-4 px-4 font-medium">35-37</td>
+                    <td class="py-4 px-4"><strong>B-Streptokokken-Test</strong></td>
+                    <td class="py-4 px-4 text-xs">Abstrich zur Vermeidung von Infektionen bei der Geburt</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="mt-6 p-4 bg-amber-50 border border-amber-200 rounded-lg">
+              <p class="text-sm text-amber-800">
+                <i class="fas fa-info-circle mr-2"></i>
+                <strong>Hinweis:</strong> Ab der 32. SSW finden die Untersuchungen alle zwei Wochen statt, ab der 36. SSW wöchentlich
+                <a href="https://www.eltern.de/schwangerschaft/vorsorgeuntersuchung-12354954.html" class="citation" target="_blank">[96]</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trimester Sections -->
+      <section class="px-8 py-12">
+        <div class="max-w-6xl mx-auto">
+          <h2 class="serif text-4xl font-bold text-center mb-12 text-gradient">Deine Schwangerschaft in Trimestern</h2>
+
+          <div class="grid md:grid-cols-3 gap-8">
+            <!-- First Trimester -->
+            <div class="section-card rounded-2xl p-8">
+              <div class="text-center mb-6">
+                <div class="w-16 h-16 bg-stone-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <i class="fas fa-seedling text-2xl text-stone-600"></i>
+                </div>
+                <h3 class="serif text-2xl font-bold text-stone-800">Trimester 1</h3>
+                <p class="text-stone-600">SSW 1-12</p>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <h4 class="font-semibold text-stone-800 mb-2">Vorsorgeuntersuchungen</h4>
+                  <ul class="text-sm space-y-1 text-stone-600">
+                    <li>• Erstuntersuchung (SSW 5-8)</li>
+                    <li>• 1. Ultraschall (SSW 9-12)</li>
+                    <li>• Blut- und Urintests</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 class="font-semibold text-stone-800 mb-2">Bewegungstipps</h4>
+                  <ul class="text-sm space-y-1 text-stone-600">
+                    <li>• Sanft beginnen</li>
+                    <li>• Spaziergänge, Schwimmen</li>
+                    <li>• Keine Bauchübungen</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Second Trimester -->
+            <div class="section-card rounded-2xl p-8">
+              <div class="text-center mb-6">
+                <div class="w-16 h-16 bg-stone-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <i class="fas fa-heart text-2xl text-stone-600"></i>
+                </div>
+                <h3 class="serif text-2xl font-bold text-stone-800">Trimester 2</h3>
+                <p class="text-stone-600">SSW 13-28</p>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <h4 class="font-semibold text-stone-800 mb-2">Vorsorgeuntersuchungen</h4>
+                  <ul class="text-sm space-y-1 text-stone-600">
+                    <li>• 2. Ultraschall (SSW 19-22)</li>
+                    <li>• Diabetes-Screening (SSW 24-28)</li>
+                    <li>• Reguläre Kontrollen</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 class="font-semibold text-stone-800 mb-2">Bewegungstipps</h4>
+                  <ul class="text-sm space-y-1 text-stone-600">
+                    <li>• Ideale Aktivitätsphase</li>
+                    <li>• Yoga, Pilates</li>
+                    <li>• Beckenbodentraining</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Third Trimester -->
+            <div class="section-card rounded-2xl p-8">
+              <div class="text-center mb-6">
+                <div class="w-16 h-16 bg-stone-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <i class="fas fa-baby text-2xl text-stone-600"></i>
+                </div>
+                <h3 class="serif text-2xl font-bold text-stone-800">Trimester 3</h3>
+                <p class="text-stone-600">SSW 29-40</p>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <h4 class="font-semibold text-stone-800 mb-2">Vorsorgeuntersuchungen</h4>
+                  <ul class="text-sm space-y-1 text-stone-600">
+                    <li>• 3. Ultraschall (SSW 29-32)</li>
+                    <li>• B-Streptokokken-Test (SSW 35-37)</li>
+                    <li>• Wöchentliche Kontrollen</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 class="font-semibold text-stone-800 mb-2">Bewegungstipps</h4>
+                  <ul class="text-sm space-y-1 text-stone-600">
+                    <li>• Geburtsvorbereitung</li>
+                    <li>• Entspannungstechniken</li>
+                    <li>• Sanfte Bewegung</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Yoga Section -->
+      <section class="px-8 py-12 bg-gradient-to-br from-stone-50 to-stone-100">
+        <div class="max-w-4xl mx-auto">
+          <div class="section-card rounded-2xl p-8">
+            <h2 class="serif text-3xl font-bold mb-6 text-gradient">Yoga in der Schwangerschaft</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h3 class="serif text-xl font-semibold mb-4 text-stone-800">Vorteile</h3>
+                <ul class="space-y-2 text-sm">
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-stone-400 mt-1 mr-3"></i>
+                    <span>Reduziert Stress und Ängste
+                      <a href="https://www.wunder-frau.de/blog/schwangerschaftsyoga-antworten-auf-die-10-wichtigsten-fragen/" class="citation" target="_blank">[121]</a>
+                    </span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-stone-400 mt-1 mr-3"></i>
+                    <span>Lindert Rückenschmerzen und Übelkeit</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-stone-400 mt-1 mr-3"></i>
+                    <span>Verbessert Schlafqualität</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-check-circle text-stone-400 mt-1 mr-3"></i>
+                    <span>Stärkt Muskulatur und Beckenboden</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="serif text-xl font-semibold mb-4 text-stone-800">Empfohlene Übungen</h3>
+                <ul class="space-y-2 text-sm">
+                  <li class="flex items-start">
+                    <i class="fas fa-spa text-stone-400 mt-1 mr-3"></i>
+                    <span>Katze-Kuh (Marjaryasana/Bitilasana)</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-spa text-stone-400 mt-1 mr-3"></i>
+                    <span>Der Baum (Vrksasana) mit Unterstützung</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-spa text-stone-400 mt-1 mr-3"></i>
+                    <span>Gebundener Winkel (Baddha Konasana)</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-spa text-stone-400 mt-1 mr-3"></i>
+                    <span>Beckenbodentraining</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="mt-8 p-4 bg-stone-50 border border-stone-200 rounded-lg">
+              <p class="text-sm text-stone-700">
+                <i class="fas fa-exclamation-triangle text-amber-500 mr-2"></i>
+                <strong>Wichtig:</strong> Ab dem zweiten Trimester sollten Übungen in Bauchlage vermieden werden. Ab der 28. SSW keine Übungen mehr in Rückenlage durchführen
+                <a href="https://mamanamaste.de/schwangerschaftsyoga-dos-and-donts/" class="citation" target="_blank">[123]</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Safety Guidelines -->
+      <section class="px-8 py-12">
+        <div class="max-w-4xl mx-auto">
+          <div class="section-card rounded-2xl p-8">
+            <h2 class="serif text-3xl font-bold mb-6 text-gradient">Sicherheit geht vor</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div>
+                <h3 class="serif text-xl font-semibold mb-4 text-red-700">
+                  <i class="fas fa-exclamation-triangle mr-2"></i>
+                  Warnsignale
+                </h3>
+                <p class="text-sm text-stone-600 mb-4">Bei diesen Symptomen sofort Training abbrechen und Arzt konsultieren:</p>
+                <ul class="space-y-1 text-sm">
+                  <li>• Vaginale Blutungen</li>
+                  <li>• Starke Unterleibs- oder Rückenschmerzen</li>
+                  <li>• Regelmäßige oder schmerzhafte Wehen</li>
+                  <li>• Schwindel oder Atemnot</li>
+                  <li>• Plötzliche Schwellungen</li>
+                  <li>• Verminderte Kindsbewegungen</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="serif text-xl font-semibold mb-4 text-red-700">
+                  <i class="fas fa-ban mr-2"></i>
+                  Zu vermeidende Sportarten
+                </h3>
+                <ul class="space-y-1 text-sm">
+                  <li>• Kampfsportarten</li>
+                  <li>• Ballsportarten mit Körperkontakt</li>
+                  <li>• Reiten, Inline-Skaten, Ski alpin</li>
+                  <li>• Tauchen mit Gerät</li>
+                  <li>• Gewichtheben mit schweren Gewichten</li>
+                  <li>• Hot Yoga oder Sport bei großer Hitze</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="mt-8 p-6 bg-green-50 border border-green-200 rounded-lg">
+              <h4 class="font-semibold text-green-800 mb-2">
+                <i class="fas fa-lightbulb mr-2"></i>
+                Allgemeine Empfehlungen
+              </h4>
+              <p class="text-sm text-green-700">
+                Es wird empfohlen, an mindestens fünf Tagen pro Woche etwa 30 Minuten moderat körperlich aktiv zu sein. &#34;Moderat&#34; bedeutet, dass du dich während des Trainings noch unterhalten kannst, ohne außer Atem zu geraten
+                <a href="https://www.helios-gesundheit.de/standorte-angebote/kliniken/koethen/fachbereiche/geburtshilfe/sport-in-der-schwangerschaft/" class="citation" target="_blank">[61]</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="px-8 py-12 bg-gradient-to-br from-stone-50 to-stone-100">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="serif text-4xl font-bold text-center mb-12 text-gradient">Häufig gestellte Fragen</h2>
+
+          <div class="space-y-6">
+            <div class="section-card rounded-2xl p-6">
+              <h3 class="serif text-xl font-semibold mb-3 text-stone-800">Wie oft muss ich während der Schwangerschaft zur Vorsorgeuntersuchung gehen?</h3>
+              <p class="text-stone-700">
+                In der Regel sind mindestens zehn Vorsorgeuntersuchungen vorgesehen. Bis zur 32. Schwangerschaftswoche finden diese etwa alle vier Wochen statt, danach alle zwei Wochen
+                <a href="https://www.eltern.de/schwangerschaft/vorsorgeuntersuchung-12354954.html" class="citation" target="_blank">[96]</a>.
+              </p>
+            </div>
+
+            <div class="section-card rounded-2xl p-6">
+              <h3 class="serif text-xl font-semibold mb-3 text-stone-800">Welche Sportarten sind in der Schwangerschaft besonders geeignet?</h3>
+              <p class="text-stone-700">
+                Geeignete Sportarten sind Spazierengehen, Walken, Schwimmen, Aquafitness, sanftes Radfahren sowie spezielles Schwangerschaftsyoga und Pilates
+                <a href="https://www.schwanger.at/artikel/sport-in-der-schwangerschaft.html" class="citation" target="_blank">[59]</a>. Diese Aktivitäten schonen die Gelenke und fördern das Wohlbefinden.
+              </p>
+            </div>
+
+            <div class="section-card rounded-2xl p-6">
+              <h3 class="serif text-xl font-semibold mb-3 text-stone-800">Was ist der orale Glukosetoleranztest (oGTT) und wann wird er durchgeführt?</h3>
+              <p class="text-stone-700">
+                Der oGTT dient dem Screening auf Schwangerschaftsdiabetes und wird in der Regel zwischen der 24. und 28. SSW durchgeführt
+                <a href="https://www.familienplanung.de/schwangerschaft/schwangerschaftsvorsorge-und-begleitung/vorsorge-zur-sicherheit/" class="citation" target="_blank">[98]</a>. Dabei trinkst du eine Zuckerlösung, und der Blutzucker wird zu verschiedenen Zeitpunkten gemessen.
+              </p>
+            </div>
+
+            <div class="section-card rounded-2xl p-6">
+              <h3 class="serif text-xl font-semibold mb-3 text-stone-800">Ist Yoga in der Schwangerschaft sicher?</h3>
+              <p class="text-stone-700">
+                Ja, spezielles Schwangerschaftsyoga ist eine sehr gute Möglichkeit, um in der Schwangerschaft aktiv zu bleiben
+                <a href="https://www.velapilates.de/blogs/yogauebungen-schwangerschaft" class="citation" target="_blank">[51]</a>. Es stärkt den Körper, fördert die Entspannung und bereitet auf die Geburt vor. Wichtig ist, dass die Übungen an die Schwangerschaft angepasst sind.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Conclusion -->
+      <section id="conclusion" class="px-8 py-12">
+        <div class="max-w-4xl mx-auto">
+          <div class="section-card rounded-2xl p-8">
+            <h2 class="serif text-3xl font-bold mb-6 text-gradient">Gut vorbereitet in die Geburt</h2>
+
+            <div class="prose prose-lg max-w-none">
+              <p class="text-lg leading-relaxed mb-6">
+                Eine Schwangerschaft ist eine besondere Zeit, die mit Vorfreude, aber auch mit vielen Fragen verbunden sein kann. Regelmäßige <strong>Vorsorgeuntersuchungen</strong> sind der Schlüssel, um die Gesundheit von dir und deinem Baby sicherzustellen. Sie ermöglichen es, den Schwangerschaftsverlauf genau zu verfolgen und bei eventuellen Auffälligkeiten rechtzeitig zu handeln.
+              </p>
+
+              <div class="bg-stone-50 border-l-4 border-stone-400 p-6 my-8">
+                <h3 class="serif text-xl font-semibold mb-4">Abschließende Tipps für eine gesunde Schwangerschaft:</h3>
+                <ul class="grid md:grid-cols-2 gap-4">
+                  <li class="flex items-start">
+                    <i class="fas fa-utensils text-stone-400 mt-1 mr-3"></i>
+                    <span><strong>Ernährung:</strong> Achte auf eine ausgewogene und nährstoffreiche Ernährung</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-tint text-stone-400 mt-1 mr-3"></i>
+                    <span><strong>Flüssigkeit:</strong> Trinke ausreichend Wasser über den Tag verteilt</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-bed text-stone-400 mt-1 mr-3"></i>
+                    <span><strong>Ruhe:</strong> Gönne dir genug Pausen und Schlaf</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-book text-stone-400 mt-1 mr-3"></i>
+                    <span><strong>Information:</strong> Besuche Geburtsvorbereitungskurse</span>
+                  </li>
+                </ul>
+              </div>
+
+              <p class="text-lg leading-relaxed">
+                Jede Schwangerschaft ist einzigartig. Wir hoffen, dass dir dieser Ratgeber wertvolle Informationen und Anregungen für deine eigene Reise gegeben hat. Vertraue deinem Körper – er ist zu Großartigem fähig. Lerne, auf seine Signale zu hören, und genieße diese besondere Zeit.
+              </p>
+
+              <div class="mt-8 text-center">
+                <p class="text-stone-600 italic">
+                  &#34;Der Weg zur Mutterschaft ist eine Reise der Liebe, des Vertrauens und der wunderbaren Veränderung.&#34;
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer
+      <footer class="px-8 py-12 bg-stone-800 text-stone-200">
+        <div class="max-w-4xl mx-auto text-center">
+          <p class="text-sm">
+            Dieser Ratgeber ersetzt keine medizinische Beratung. Bitte konsultiere immer deinen Arzt oder deine Hebamme bei Fragen oder Unsicherheiten.
+          </p>
+          <div class="mt-4 text-xs text-stone-400">
+            Alle Quellen wurden sorgfältig ausgewählt und überprüft. Stand: Juli 2025
+          </div>
+        </div>
+      </footer> -->
+    </main>
+
+    <script>
+        // Initialize Mermaid with custom configuration
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                primaryColor: '#f8fafc',
+                primaryTextColor: '#1f2937',
+                primaryBorderColor: '#1f2937',
+                lineColor: '#6b7280',
+                secondaryColor: '#f1f5f9',
+                tertiaryColor: '#ffffff',
+                background: '#ffffff',
+                mainBkg: '#f8fafc',
+                secondBkg: '#f1f5f9',
+                tertiaryBkg: '#ffffff',
+                nodeBorder: '#1f2937',
+                clusterBkg: '#f8fafc',
+                edgeLabelBackground: '#ffffff',
+                nodeTextColor: '#1f2937'
+            },
+            flowchart: {
+                useMaxWidth: false,
+                htmlLabels: true,
+                curve: 'basis',
+                padding: 20
+            },
+            fontFamily: 'Inter, sans-serif',
+            fontSize: 14
+        });
+
+        // Initialize Mermaid Controls for zoom and pan
+        function initializeMermaidControls() {
+            const containers = document.querySelectorAll('.mermaid-container');
+
+            containers.forEach(container => {
+            const mermaidElement = container.querySelector('.mermaid');
+            let scale = 1;
+            let isDragging = false;
+            let startX, startY, translateX = 0, translateY = 0;
+
+            // 触摸相关状态
+            let isTouch = false;
+            let touchStartTime = 0;
+            let initialDistance = 0;
+            let initialScale = 1;
+            let isPinching = false;
+
+            // Zoom controls
+            const zoomInBtn = container.querySelector('.zoom-in');
+            const zoomOutBtn = container.querySelector('.zoom-out');
+            const resetBtn = container.querySelector('.reset-zoom');
+            const fullscreenBtn = container.querySelector('.fullscreen');
+
+            function updateTransform() {
+                mermaidElement.style.transform = `translate(${translateX}px, ${translateY}px) scale(${scale})`;
+
+                if (scale > 1) {
+                container.classList.add('zoomed');
+                } else {
+                container.classList.remove('zoomed');
+                }
+
+                mermaidElement.style.cursor = isDragging ? 'grabbing' : 'grab';
+            }
+
+            if (zoomInBtn) {
+                zoomInBtn.addEventListener('click', () => {
+                scale = Math.min(scale * 1.25, 4);
+                updateTransform();
+                });
+            }
+
+            if (zoomOutBtn) {
+                zoomOutBtn.addEventListener('click', () => {
+                scale = Math.max(scale / 1.25, 0.3);
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+                updateTransform();
+                });
+            }
+
+            if (resetBtn) {
+                resetBtn.addEventListener('click', () => {
+                scale = 1;
+                translateX = 0;
+                translateY = 0;
+                updateTransform();
+                });
+            }
+
+            if (fullscreenBtn) {
+                fullscreenBtn.addEventListener('click', () => {
+                if (container.requestFullscreen) {
+                    container.requestFullscreen();
+                } else if (container.webkitRequestFullscreen) {
+                    container.webkitRequestFullscreen();
+                } else if (container.msRequestFullscreen) {
+                    container.msRequestFullscreen();
+                }
+                });
+            }
+
+            // Mouse Events
+            mermaidElement.addEventListener('mousedown', (e) => {
+                if (isTouch) return; // 如果是触摸设备，忽略鼠标事件
+
+                isDragging = true;
+                startX = e.clientX - translateX;
+                startY = e.clientY - translateY;
+                mermaidElement.style.cursor = 'grabbing';
+                updateTransform();
+                e.preventDefault();
+            });
+
+            document.addEventListener('mousemove', (e) => {
+                if (isDragging && !isTouch) {
+                translateX = e.clientX - startX;
+                translateY = e.clientY - startY;
+                updateTransform();
+                }
+            });
+
+            document.addEventListener('mouseup', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+            document.addEventListener('mouseleave', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+            // 获取两点之间的距离
+            function getTouchDistance(touch1, touch2) {
+                return Math.hypot(
+                touch2.clientX - touch1.clientX,
+                touch2.clientY - touch1.clientY
+                );
+            }
+
+            // Touch Events - 触摸事件处理
+            mermaidElement.addEventListener('touchstart', (e) => {
+                isTouch = true;
+                touchStartTime = Date.now();
+
+                if (e.touches.length === 1) {
+                // 单指拖动
+                isPinching = false;
+                isDragging = true;
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+
+                } else if (e.touches.length === 2) {
+                // 双指缩放
+                isPinching = true;
+                isDragging = false;
+
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                initialDistance = getTouchDistance(touch1, touch2);
+                initialScale = scale;
+                }
+
+                e.preventDefault();
+            }, { passive: false });
+
+            mermaidElement.addEventListener('touchmove', (e) => {
+                if (e.touches.length === 1 && isDragging && !isPinching) {
+                // 单指拖动
+                const touch = e.touches[0];
+                translateX = touch.clientX - startX;
+                translateY = touch.clientY - startY;
+                updateTransform();
+
+                } else if (e.touches.length === 2 && isPinching) {
+                // 双指缩放
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                const currentDistance = getTouchDistance(touch1, touch2);
+
+                if (initialDistance > 0) {
+                    const newScale = Math.min(Math.max(
+                    initialScale * (currentDistance / initialDistance),
+                    0.3
+                    ), 4);
+                    scale = newScale;
+                    updateTransform();
+                }
+                }
+
+                e.preventDefault();
+            }, { passive: false });
+
+            mermaidElement.addEventListener('touchend', (e) => {
+                // 重置状态
+                if (e.touches.length === 0) {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+                // 延迟重置isTouch，避免鼠标事件立即触发
+                setTimeout(() => {
+                    isTouch = false;
+                }, 100);
+                } else if (e.touches.length === 1 && isPinching) {
+                // 从双指变为单指，切换为拖动模式
+                isPinching = false;
+                isDragging = true;
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+                }
+
+                updateTransform();
+            });
+
+            mermaidElement.addEventListener('touchcancel', (e) => {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+                setTimeout(() => {
+                isTouch = false;
+                }, 100);
+
+                updateTransform();
+            });
+
+            // Enhanced wheel zoom with better center point handling
+            container.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                const rect = container.getBoundingClientRect();
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+                const delta = e.deltaY > 0 ? 0.9 : 1.1;
+                const newScale = Math.min(Math.max(scale * delta, 0.3), 4);
+
+                // Adjust translation to zoom towards center
+                if (newScale !== scale) {
+                const scaleDiff = newScale / scale;
+                translateX = translateX * scaleDiff;
+                translateY = translateY * scaleDiff;
+                scale = newScale;
+
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+
+                updateTransform();
+                }
+            });
+
+            // Initialize display
+            updateTransform();
+            });
+        }
+
+        // Initialize Mermaid and controls after page load
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize Mermaid
+            mermaid.initialize({
+                startOnLoad: true,
+                theme: 'base',
+                themeVariables: {
+                    primaryColor: '#f8fafc',
+                    primaryTextColor: '#1f2937',
+                    primaryBorderColor: '#1f2937',
+                    lineColor: '#6b7280',
+                    secondaryColor: '#f1f5f9',
+                    tertiaryColor: '#ffffff',
+                    background: '#ffffff',
+                    mainBkg: '#f8fafc',
+                    secondBkg: '#f1f5f9',
+                    tertiaryBkg: '#ffffff',
+                    nodeBorder: '#1f2937',
+                    clusterBkg: '#f8fafc',
+                    edgeLabelBackground: '#ffffff',
+                    nodeTextColor: '#1f2937'
+                },
+                flowchart: {
+                    useMaxWidth: false,
+                    htmlLabels: true,
+                    curve: 'basis',
+                    padding: 20
+                },
+                fontFamily: 'Inter, sans-serif',
+                fontSize: 14
+            });
+
+            // Initialize Mermaid controls
+            initializeMermaidControls();
+        });
+
+        // Smooth scrolling for TOC links
+        document.querySelectorAll('.toc-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Active TOC link highlighting
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const tocLinks = document.querySelectorAll('.toc-link');
+            
+            let currentSection = '';
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top <= 100 && rect.bottom >= 100) {
+                    currentSection = section.id;
+                }
+            });
+            
+            tocLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + currentSection) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+  
+
+</body></html>
